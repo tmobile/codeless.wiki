@@ -5,7 +5,26 @@
 * [Project Structure](https://github.com/tmobile/codeless/wiki#project-structure)
 
 # Introduction
+
+T-Mobile's Codeless Project is an open source Test Automation Framework that enables users to define web API and UI tests in a non-programmatic way, while leveraging application models to enable rapid development of maintainable test case automation.
+
+Application and service models are seamlessly combined with keyword driven test definitions, to create suites of tests. Services are modeled using swagger or postman collections. UI applications are modeled using YAML based page objects. Test steps, cases, and suites are defined in excel spreadsheets, referencing model artifacts from the application under test.
+
 # High-level features
+
+- Model-based Testing
+- Keyword Driven Test Steps
+- Hybrid Test Cases invoking APIs and web based UIs
+- Parallel Test Execution
+- Dynamic Test Data injection with Runtime Overrides
+- Selenium Grid support for remote UI test execution
+
+### Built With
+- Java
+- Selenium
+- REST Assured
+- TestNG
+
 # Setup
 Point to readme.md
 How to execute the sample skeleton tests
