@@ -10,8 +10,14 @@
 Point to readme.md
 How to execute the sample skeleton tests
 # Project Structure
+Brief description on the structure of the code: library, skeleton/model, skeleton/tests. no need to dive too deep into how to define these and best practices. we'll create sub-pages for these.
 # Contribute
 How to change library code and compile
 
-#Sub pages
-- 123
+# Sub pages
+- Variable Definitions
+- Models
+- Suites
+- UI Test Specifics
+- API Test Specifics
+- Hybrid Test (passing variables between the two)
