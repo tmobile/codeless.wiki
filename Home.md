@@ -61,6 +61,7 @@ Example usage project can be viewed here (link)
 How to change library code and compile
 
 # Sub pages
+(need to build instructions/samples for our stories e.g., comment line with '#'   https://rally1.rallydev.com/#/50073723271ud/detail/portfolioitem/feature/258707193376/userstories)
 - Variable Definitions
 - Models
 - Suites
