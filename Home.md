@@ -28,8 +28,35 @@ Application and service models are seamlessly combined with keyword driven test 
 # Setup
 Point to readme.md
 How to execute the sample skeleton tests
+
 # Project Structure
 Brief description on the structure of the code: library, skeleton/model, skeleton/tests. no need to dive too deep into how to define these and best practices. we'll create sub-pages for these.
+
+Example usage project can be viewed here (link)
+
+- bin directory contains the framework jar and shell script executors
+- models directory contains multiple folders for defining service and ui application models
+- suites directory contains the excel workbooks defining test suites
+
+```
+/bin
+..run.bat
+..run.sh
+..codeless_test.jar
+
+/models
+../customer-service
+....swagger.yaml
+../order-service
+....postman-collection.yaml
+../online-store
+....login-page.yaml
+....cart-page.yaml
+
+/suites
+..regression.xlsx
+..new-project.xlsx
+```
 # Contribute
 How to change library code and compile
 
