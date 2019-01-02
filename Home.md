@@ -6,5 +6,9 @@
 
 # Introduction
 # High-level features
-# Setup (readme)
+# Setup
+Point to readme.md
+How to execute the test
 # Project Structure
+# Contribute
+How to change library code and compile
