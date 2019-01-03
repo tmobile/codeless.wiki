@@ -64,7 +64,7 @@ How to change library code and compile
 (need to build instructions/samples for our stories e.g., comment line with '#'   https://rally1.rallydev.com/#/50073723271ud/detail/portfolioitem/feature/258707193376/userstories)
 - Variable Definitions
 - Models
-- Suites
+- [Suites](https://github.com/tmobile/codeless/wiki/How-to-write-UI,-API-and-Hybrid-Test-Suites)
 - [UI Test Specifics](https://github.com/tmobile/codeless/wiki/How-to-write-UI-Test-using-codeless)
 - API Test Specifics
 - Hybrid Test (passing variables between the two)
