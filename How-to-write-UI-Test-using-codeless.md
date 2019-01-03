@@ -5,7 +5,7 @@
 ```ExampleFileName: "demo_ui.xlsx"```.
 
 ### 1.1 Setting up UI config sheet
- - Create a config sheet in the .xlsx file that was created in the step 1 and sheet name should start with  **"c-"** . <br/>```Example UI config sheet name : "c-demo"```.
+ - Create a config sheet in the .xlsx file that was created in the step 1 and sheet name must start with  **"c-"** . <br/>```Example UI config sheet name : "c-demo"```.
 
 | key |	value |	comments |
 | --- | ----- | -------- |
