@@ -15,8 +15,8 @@
 | webdriver.platform.chrome | Windows | Platform type for remote web driver intializing. |
 | webdriver.version.chrome | 61.0 |	Version for platform type selected. |
 | webdriver.path.firefox | web_drivers/windows/geckodriver.exe | Path to the gecko webdriver to use for this machine. Installed under codeless skeleton <INSTALL_DIR>/lib/webdrivers/<OS>/ by default. For Windows: lib/web_drivers/windows/geckodriver.exe For Mac: lib/web_drivers/mac/geckodriver.exe |
-| webdriver.platform.chrome | Windows | Platform type for remote web driver intializing. |
-| webdriver.version.chrome | 60	| Version for platform type selected. |
+| webdriver.platform.firefox | Windows | Platform type for remote web driver intializing. |
+| webdriver.version.firefox | 60 | Version for platform type selected. |
 | webdriver.path.ie	| web_drivers/windows/IEDriverServer.exe | Path to the IE webdriver to use for this machine. Installed under codeless skeleton <INSTALL_DIR>/lib/webdrivers/<OS>/ by default. For Windows only: lib/web_drivers/windows/IEDriverServer.exe no other valid settings. |
 | webdriver.platform.ie | Windows |	Platform type for remote web driver intializing. |
 | webdriver.version.ie | 11 | Version for platform type selected. |
