@@ -65,6 +65,6 @@ How to change library code and compile
 - Variable Definitions
 - Models
 - Suites
-- UI Test Specifics
+- [UI Test Specifics](https://github.com/tmobile/codeless/wiki/How-to-write-UI-Test-using-codeless)
 - API Test Specifics
 - Hybrid Test (passing variables between the two)
