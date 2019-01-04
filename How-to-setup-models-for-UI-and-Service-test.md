@@ -7,17 +7,11 @@ example:
 username:
     by: "name"
     locator: "username"
-password:
-    by: "name"
-    locator: "password"
 login:
     by: "xpath"
     locator: "/html/body/app-root/app-login/div/div/div[1]/form/div[11]/div/button"
-virtual service project name:
-    by: "name"
-    locator: "projectName"
 blank:
-    by: "css"
+    by: "cssSelector"
     locator: "input[value='TEST']"
 browse:
     by: "className"
@@ -26,3 +20,6 @@ slack:
     by: "name"
     locator: "slackNotification"
 ```
+
+> save your model files as yaml in models folder of skeleton project with above format.
+> refer to the element you want to interact with in your test case steps Target column.
