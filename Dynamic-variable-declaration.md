@@ -5,14 +5,26 @@ example:
 
 | Step | Target | Action | Input | Overrides |
 | ------ | ------ | ------ | ------ | ------ |
-| navigate to page | | goto | {{app}} |
+| navigate to page | | goto | {{app}} | |
 
 Let say you have above example excel test that has a step to navigate to a page. you can directly put a url under input column where it says '{{app}}', But that means your test step is bound to that url which doesn't give you much flexiablity to change the url easily without manually open the excel sheet and change it to a different url value. 
 Dynamic variable reference helps you to easily change any input value from different input sources. Below section explains how many test data input source that the framework is reading from and there priority heirarchy.
-# Test data sources
+### Test data sources
 There can be different source where you can define key -> value pair to be used in your test.
 List of source you can have test data references:
 - System properties
 - Environment variable
 - d-default excel sheet
 - d-<env> excel sheet
+
+##### System Properties:
+Test data values defined in system properties take a higher priority.
+example:
+```
+-Dapp=https:\\www.yahoo.com
+```
+Above we are overriding the input value of "{{app}}". If you already cloned codeless project on your local, go to <INSTALL_ROOT>/example_usage/bin folder path. There you can find windows and mac shell script files that executes codeless jar project.
+Open one of the files then you will find a line that excutes codeless jar. There you can add a system properties as showen below. 
+```
+java "-Dapp=https:\\www.yahoo.com" -jar codeless_test-0.0.3-SNAPSHOT-jar-with-dependencies.jar -suite="%1"
+```
