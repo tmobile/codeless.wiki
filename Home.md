@@ -26,8 +26,7 @@ Application and service models are seamlessly combined with keyword driven test 
 - TestNG
 
 # Setup
-Point to readme.md
-How to execute the sample skeleton tests
+* How to [execute](https://github.com/tmobile/codeless/README.md) sample codeless tests.
 
 # Project Structure
 Brief description on the structure of the code: library, skeleton/model, skeleton/tests. no need to dive too deep into how to define these and best practices. we'll create sub-pages for these.
