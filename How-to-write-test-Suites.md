@@ -14,6 +14,16 @@ chrome, ie or firefox
 * log properties: logging.details.enabled property gives flexablity for user if they want to see request/response logs in extent report
 
 ## Test sheet
+Sheet name definition: "t-<example_name>", sheet name should be prefixed with 't-' to be recognized as a
+test sheet.
+
+This sheet defines five common column that is used by the framework to load it appropriately. 
+
+* Step column
+* Action column
+* Target column
+* Input column
+* Override column
 
 ### Commenting out test steps: 
 users can skip a test steps if the step name prefixed with '#' symbol.
