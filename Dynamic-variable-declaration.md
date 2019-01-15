@@ -1,4 +1,4 @@
-Dynamic variable defination let's user define variable that can replaced at run time from test data excel sheet, system properties or from environment variable.
+Dynamic variable lets user define variable that can replaced at run time from test data excel sheet, system properties or from environment variable.
 The purpose of having this feature helps users to write tests that can run parallely with different test inputs and to write test steps that refer inputs from previous test step run.
 
 example:
