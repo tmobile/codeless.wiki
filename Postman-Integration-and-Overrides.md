@@ -5,3 +5,4 @@ This page will give you the understanding and implementation of postman collecti
 * Create a test suite (.xlsx) with in the `suites` folder and update the test data `t-` tab with the test steps.
 * In test steps update the `Action` as `ServiceCall`, `Target` as `servicename.path` from `models`, `Input` as the API calling method `POST or GET or PUT or DELETE or any other`, rest of the fields can be more generic.
 * Go to `exmaple_usage/bin` in command prompt and execute as `run.bat <testsuitename.xlsx>`
+* Verify the logs and extended report for the test results.
