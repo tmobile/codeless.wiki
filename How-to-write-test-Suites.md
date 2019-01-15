@@ -3,7 +3,7 @@ Sheet name definition: "c-<example_name>", sheet name should be prefixed with 'c
 configuration sheet.
 Configuration sheet defines configurations that are need to run code less tests. This sheet defines key value pairs and below are common properties used.
 
-*platform-type: This config key gives user flexibility to choose what browser they want to use execute the test.
+* platform-type: This config key gives user flexibility to choose what browser they want to use execute the test.
 exampel:
 ```
 chrome, ie or firefox
