@@ -67,4 +67,4 @@ How to change library code and compile
 - [Suites](https://github.com/tmobile/codeless/wiki/How-to-write-Test-Suites)
 - [UI Test Specifics](https://github.com/tmobile/codeless/wiki/How-to-write-UI-Test-using-codeless)
 - API Test Specifics
-- Hybrid Test (passing variables between the two)How-to-write-UI,-API-and-Hybrid-Test-Suites
+- Hybrid Test (passing variables between the two)
