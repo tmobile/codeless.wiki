@@ -1,7 +1,7 @@
 See How to write a Service Call TestStep 
 
  - Once you are done writing the teststep . If you want to refer any value from that particular service call teststep response in another service call teststep.
- - - If you want to get a variable from response in first service call test step in other service call test steps.
+ - If you want to get a variable from response in first service call test step in other service call test steps.
  
 #### Example Usage: 
 -  Export id from response body service teststep. <br/>
