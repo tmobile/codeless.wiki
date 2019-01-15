@@ -61,7 +61,6 @@ Application and service models are seamlessly combined with keyword driven test 
 How to change library code and compile
 
 # Sub pages
-(need to build instructions/samples for our stories e.g., comment line with '#'   https://rally1.rallydev.com/#/50073723271ud/detail/portfolioitem/feature/258707193376/userstories)
 - [Variable Definitions](https://github.com/tmobile/codeless/wiki/Dynamic-variable-declaration)
 - Models
 - [Suites](https://github.com/tmobile/codeless/wiki/How-to-write-Test-Suites)
