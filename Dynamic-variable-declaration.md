@@ -34,24 +34,29 @@ Supported sheet Name = "d-dataSheet"
 Data sheet defines key value pair that can be used to substitute any dynamic value definitions ({{key}}).
 example:
 Below is the test case sheet,
+
 | Step | Action | Target | Input | Overrides |
 | ------ | ------ | ------ | ------ | ------ |
-|search google ui|goto||{{google}}||
-|sending search key | sendKeys | {{search}} | {{key}} ||
+| search google ui |goto | | {{google}} | |
+| sending search key | sendKeys | {{search}} | {{key}} ||
 
 For above test sheet the respective Data sheet will be,
 example:
 
-| google | https://www.google.com/ |
-| search | Google.googlepage.searchbar |
-| Key | seattle |
+| Key | Value |
+| ------ | ------ |
+| google | https://www.google.com/ | 
+| search | Google.googlepage.searchbar | 
+| Key | seattle | 
 
 Each curly brace variable definitions can be refer from above test data sheet definitions.
 
-##### <env> Data sheet:
+##### environment Data sheet:
 Supported sheet Name = "d-dev"
 This sheet takes lower priority than System properties, environment variable and default data sheet.
 
 example:
 
-| google| https://www.google.com/|
+| Key | Value |
+| ------ | ------ |
+| google | https://www.google.com/ |
