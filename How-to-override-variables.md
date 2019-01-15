@@ -23,10 +23,10 @@ By allowing overriding parameters we are able to create a more dynamic way to pr
 | ----- | ----- | 
 | empId | 123456 |
 | empId | 456789 |
+
 ```More information/examples on how to define diffrent parameters in a swagger file can be found here: https://swagger.io/docs/specification/describing-parameters/```
 
 # Overriding host and path
-Overriding the host and path allows the test to be more ...
 ##### t-test
 | Step | Action | Target | Input | Overrides |
 | ----- | ----- | ----- | ----- | ----- |
