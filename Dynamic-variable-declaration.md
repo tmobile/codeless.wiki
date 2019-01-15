@@ -14,7 +14,7 @@ There can be different source where you can define key -> value pair to be used 
 List of source you can have test data references:
 - System properties
 - Environment variable
-- d-default excel sheet
+- d-dataSheet excel sheet (default test data sheet)
 - d-<env> excel sheet
 
 ##### System Properties:
@@ -28,3 +28,30 @@ Open one of the files then you will find a line that excutes codeless jar. There
 ```
 java "-Dapp=https:\\www.yahoo.com" -jar codeless_test-0.0.3-SNAPSHOT-jar-with-dependencies.jar -suite="%1"
 ```
+
+##### Data sheet:
+Supported sheet Name = "d-dataSheet"
+Data sheet defines key value pair that can be used to substitute any dynamic value definitions ({{key}}).
+example:
+Below is the test case sheet,
+| Step | Action | Target | Input | Overrides |
+| ------ | ------ | ------ | ------ | ------ |
+|search google ui|goto||{{google}}||
+|sending search key | sendKeys | {{search}} | {{key}} ||
+
+For above test sheet the respective Data sheet will be,
+example:
+
+| google | https://www.google.com/ |
+| search | Google.googlepage.searchbar |
+| Key | seattle |
+
+Each curly brace variable definitions can be refer from above test data sheet definitions.
+
+##### <env> Data sheet:
+Supported sheet Name = "d-dev"
+This sheet takes lower priority than System properties, environment variable and default data sheet.
+
+example:
+
+| google| https://www.google.com/|
