@@ -30,7 +30,7 @@ Application and service models are seamlessly combined with keyword driven test 
 
 # Project Structure
 
-[Project layout](https://github.com/tmobile/codeless/blob/master/README.md) of framework components.
+[Project layout](https://github.com/tmobile/codeless/blob/master/README.md###Project Structure) of framework components.
 
 > Example usage project can be viewed here (link)
 
