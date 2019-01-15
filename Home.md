@@ -26,7 +26,7 @@ Application and service models are seamlessly combined with keyword driven test 
 - TestNG
 
 # Setup
-* How to [execute](https://github.com/tmobile/codeless/blob/master/README.md) sample codeless tests.
+* How to [setup](https://github.com/tmobile/codeless/blob/master/README.md) ETP codeless test framework.
 
 # Project Structure
 
