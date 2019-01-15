@@ -1,4 +1,4 @@
-This page will give you the understanding and implementation of postman collection.
+This page will give you the understanding and implementation of postman collection for API testing.
 ## Using postman collection for API testing :
 * Create an API postman collection in standard format of postman. Recommended is to export the API request format as collection from postman.
 * Create a folder with the service name with in the `models` folder and keep the collection inside of the service.
