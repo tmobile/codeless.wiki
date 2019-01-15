@@ -7,7 +7,7 @@ This page will give you the understanding and implementation of postman collecti
 * Go to `exmaple_usage/bin` in command prompt and execute as `run.bat <testsuitename.xlsx>`
 * Verify the logs and extended report for the test results.
 ## Overriding or assigning values for variable in postman collection (set request body):
-This feature can be used to arsetest data based on environment (Dev/Prod).
+This feature can be used to parse test data based on environment (Dev/Prod) without changing the postman collection.
 * Create an API postman collection in standard format of postman and key-values should be as variables `<{{varname}}>`. Recommended is to export the API request format as collection from postman.
 * Create a folder with the service name with in the `models` folder and keep the collection inside of the service.
 * Create a test suite (.xlsx) with in the `suites` folder and update the test data `t-` tab with the test steps.
