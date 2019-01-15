@@ -7,7 +7,8 @@ See How to write a Service Call TestStep
 -  Export id from response body service teststep. <br/>
  ``` Res Body: {"name":"etp","salary":"123456789","age":"100","id":"5817"} ```
 - In overrides column you need to write as . <br/>
- ```export::key::JSONPATH::id ```.
+ ```export::keyname::JSONPATH::id ```.
+- In any service call step depends on where you want to use we need to write as shown below. So at run time it replaces it with dynamic value from the response body of the export service teststep
 
 | Target | overrides |
 | ------ | --------- |
