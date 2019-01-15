@@ -62,7 +62,7 @@ How to change library code and compile
 
 # Sub pages
 (need to build instructions/samples for our stories e.g., comment line with '#'   https://rally1.rallydev.com/#/50073723271ud/detail/portfolioitem/feature/258707193376/userstories)
-- Variable Definitions
+- Variable Definitions(https://github.com/tmobile/codeless/wiki/Dynamic-variable-declaration)
 - Models
 - [Suites](https://github.com/tmobile/codeless/wiki/How-to-write-UI,-API-and-Hybrid-Test-Suites)
 - [UI Test Specifics](https://github.com/tmobile/codeless/wiki/How-to-write-UI-Test-using-codeless)
