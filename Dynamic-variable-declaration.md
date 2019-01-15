@@ -28,10 +28,16 @@ Open one of the files then you will find a line that excutes codeless jar. There
 ```
 java "-Dapp=https:\\www.yahoo.com" -jar codeless_test-0.0.3-SNAPSHOT-jar-with-dependencies.jar -suite="%1"
 ```
+##### Environment Variables:
+
+If you open command prompt on windows and run command 'Set', you will see list of environment variables defined. If you
+have to use any environment variable definition on you test data sheet that will be possible.
+Environment variables take the second priority below System properties.
 
 ##### Data sheet:
 Supported sheet Name = "d-dataSheet"
-Data sheet defines key value pair that can be used to substitute any dynamic value definitions ({{key}}).
+Data sheet defines key value pair that can be used to substitute any dynamic value definitions ({{key}}). If variable key
+defined in test sheet doesn't match any of system properties or environment variable it looks value from this sheet.
 example:
 Below is the test case sheet,
 
