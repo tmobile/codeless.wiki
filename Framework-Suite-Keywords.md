@@ -1,15 +1,15 @@
 | keyword | Columns | Description |
 | ------- | ------ | --------- |
-| config | Action | configuration step indicator |
-| serviceCall | Action | service step indicator |
-| goto | Action | Navigate to a page for a ui step |
+| config | Action | Framework know this is configuration step |
+| serviceCall | Action | Framework will recognize as a service step |
+| goto | Action | Navigate to a page for input ui step value |
 | sendKeys | Action | send a text value to a ui element |
 | click | Action | click a page element for a ui step |
 |  |  |  |
-| POST | Input | service call step |
-| GET | Input | service call step |
+| POST | Input | defines post service call operation |
+| GET | Input | defines get service call operation |
 |  |  |  |
-| {{}}| Target, Input, Overrides | ... |
+| {{<key>}} | Target, Input, Overrides | This value |
 | :: | Overrides | ... |
 | export | Overrides | ... |
 | body | Overrides | ... |
