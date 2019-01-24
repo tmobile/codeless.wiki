@@ -9,7 +9,7 @@
 | POST | Input | defines post service call operation |
 | GET | Input | defines get service call operation |
 |  |  |  |
-| {{<key>}} | Target, Input, Overrides | This value |
+| {{<key>}} | Target, Input, Overrides | A dynamic value declaration that refers data from test data source or at run time |
 | :: | Overrides | ... |
 | export | Overrides | ... |
 | body | Overrides | ... |
