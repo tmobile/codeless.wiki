@@ -10,7 +10,7 @@
 | GET | Input | defines get service call operation |
 |  |  |  |
 | {{<key>}} | Target, Input, Overrides | A dynamic value declaration that refers data from test data source or fulfilled at run time |
-| :: | Overrides | ... |
+| :: | Overrides | Used for keywords separation |
 | export::empId::JSONPATH::id | Overrides | Indicates variable reference between two different steps. The export keyword says I want to export a value of "id" object from step execution of this service call response JSONPATH and then assign it to a variable called "empId" |
 | body | Overrides | ... |
 | body::string | Overrides | ... |
