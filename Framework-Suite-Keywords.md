@@ -3,11 +3,11 @@
 | config | Action | Framework knows this is configuration step and loads your configuration sheet |
 | serviceCall | Action | Framework will recognize this as a service step of your test case |
 | goto | Action | Navigate to a page specified in input column |
-| sendKeys | Action | defines send a text value action on a ui element |
-| click | Action | defines a click operation on a page element for ui step |
+| sendKeys | Action | Defines send a text value action on a ui element |
+| click | Action | Defines a click operation on a page element for ui step |
 |  |  |  |
-| POST | Input | defines post service call operation |
-| GET | Input | defines get service call operation |
+| POST | Input | Defines post service call operation |
+| GET | Input | Defines get service call operation |
 |  |  |  |
 | {{<key>}} | Target, Input, Overrides | A dynamic value declaration that refers data from test data source or fulfilled at run time |
 | :: | Overrides | Used for keywords separation |
@@ -15,8 +15,8 @@
 | body | Overrides | ... |
 | body::string | Overrides | ... |
 | path | Overrides | Reference query path of a service call|
-| bodytemplate | Overrides | defines request body key value pair for a service step |
+| bodytemplate | Overrides | Defines request body key value pair for a service step |
 | JSONPATH | Overrides | Reference JSONPATH of a service call response |
 | endpoint | Overrides | keyword that let's you define host, path of a service call |
-| endpoint::host | Overrides | defines host value of a service call endpoint |
-| protocol | Overrides | defines protocol value of a service call endpoint |
+| endpoint::host | Overrides | Defines host value of a service call endpoint |
+| protocol | Overrides | Defines protocol value of a service call endpoint |
