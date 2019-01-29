@@ -10,6 +10,8 @@ See How to write a Service Call TestStep
  ```export::keyname::JSONPATH::id ```.
 - In any service call step depends on where you want to use we need to write as shown below. So at run time it replaces it with dynamic value from the response body of the export service teststep
 
+#### Example usage for PathParams overide
+
 | Target | overrides |
 | ------ | --------- |
 | customer.api.v1.employee.{id} | path:: id::keyname
