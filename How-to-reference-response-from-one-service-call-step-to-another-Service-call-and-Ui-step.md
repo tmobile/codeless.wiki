@@ -1,0 +1,31 @@
+This section describe how response object values of a service call can be referenced by service or ui steps. Using 'export' keyword the framework knows that this service step response result should be stored in a global data storage with a key reference. Any step who refers that key can get response object value of the service call response.
+
+If you are not familiar on how to write service step, see How to write a Service Call TestStep. 
+
+ - Once you are done writing the teststep . If you want to refer any value from that particular service call teststep response in another service call teststep.
+ - If you want to get a variable from response in first service call test step in other service call test steps.
+ 
+#### Example Usage: 
+-  Export id from response body service teststep. <br/>
+ ``` Res Body: {"name":"etp","salary":"123456789","age":"100","id":"5817"} ```
+- In overrides column you need to write the following . <br/>
+
+| Step| Action | Target| Input |overrides |
+| --------- | --------- | --------- | --------- | --------- |
+| POST call to customer api | serviceCall | customer.api.v1.create | POST | export::keyname::JSONPATH::id |
+
+- In any service call step depends on where you want to use we need to write as shown below. So at run time it replaces it with dynamic value from the response body of the export service teststep
+
+#### Example usage for PathParams override of a service step
+
+| Target | overrides |
+| ------ | --------- |
+| customer.api.v1.employee.{id} | path::id::{{keyname}}
+
+#### Example usage for assertion override of ui step
+
+| Input | overrides |
+| --------- | --------- |
+| {{keyname}} | assertEquals::WebDriver::getTitle::{{keyname}} |
+
+For above ui step you are saying I want to use the JSONPATH id extracted from service step should be used as an Input and as an assertion expected value.
