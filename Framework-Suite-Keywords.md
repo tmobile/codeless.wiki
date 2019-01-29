@@ -5,7 +5,6 @@
 | goto | Action | Navigate to a page specified in input column |
 | sendKeys | Action | Defines send a text value action on a ui element |
 | click | Action | Defines a click operation on a page element for ui step |
-|  |  |  |
 | POST | Input | Defines post service call operation |
 | GET | Input | Defines get service call operation |
 |  |  |  |
