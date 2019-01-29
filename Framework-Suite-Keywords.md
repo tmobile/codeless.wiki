@@ -20,3 +20,8 @@
 | endpoint | Overrides | keyword that let's you define host, path of a service call |
 | endpoint::host | Overrides | Defines host value of a service call endpoint |
 | protocol | Overrides | Defines protocol value of a service call endpoint |
+| waitTime::value | Overrides | waits for that value of time |
+| waitType::visible | Overrides | waits until the webelement is visble till the waitTime declared value if there is no waitTime declared it takes the default value  |
+| waitType::clickable | Overrides | waits until the webelement is clickable |
+| waitType::waitForPageLoad | Overrides | waits until the webpage is in ready state |
+| waitType::browserSleep | Overrides | sleeps the browser |
