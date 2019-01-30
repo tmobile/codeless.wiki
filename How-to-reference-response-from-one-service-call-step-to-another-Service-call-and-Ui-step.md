@@ -20,7 +20,7 @@ If you are not familiar on how to write service step, see How to write a Service
 
 | Step| Action | Target| Input |overrides |
 | --------- | --------- | --------- | --------- | --------- |
-| Get call to customer api | serviceCall | customer.api.v1.employee.{id} | GET | path::id::{{keyname}}
+| GET call to customer api | serviceCall | customer.api.v1.employee.{id} | GET | path::id::{{keyname}}
 
 #### Example usage for assertion override of ui step
 
