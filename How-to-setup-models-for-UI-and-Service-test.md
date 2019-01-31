@@ -11,14 +11,17 @@ login:
     by: "xpath"
     locator: "/html/body/app-root/app-login/div/div/div[1]/form/div[11]/div/button"
 blank:
-    by: "cssSelector"
+    by: "css"
     locator: "input[value='TEST']"
 browse:
-    by: "className"
+    by: "classname"
     locator: "btn-primary"
 slack:
     by: "name"
     locator: "slackNotification"
+button:
+    by: "id"
+    locator: "searchbutton"
 ```
 
 > save your model files as yaml in models folder of skeleton project with above format.
