@@ -30,6 +30,6 @@ createAccount:
 ```
 > save your model files as yaml files in the models folder of skeleton project with above format.
 
-In the example above, if there is a web element on a page with: **id = searchbutton**, you can declare that element as a button, by specifying that the locator is of type id. The example above also other ways of declaring web elements, such as by name, xpath, etc... 
+In the example above, if there is a web element on a page with: **id = searchbutton**, you can declare that element as a button, by specifying that the locator is of type id. The example above also demonstrates other ways of declaring web elements, such as by name, xpath, etc... 
 
 Refer to the element you want to interact within your test case steps, in the Target column. For example, when attempting to refer to the **browse** element defined above, and assuming this file had the directory of **models/example/examplepage.yml**, the Target column in the test sheet would contain: **example.examplepage.browse** 
