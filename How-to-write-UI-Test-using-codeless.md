@@ -48,7 +48,7 @@ An example of a TestCase sheet can be found in the **example_usage/suites** dire
   * Optional in most cases. Required in some cases with API service calls. (serviceCall action).
   * Variable text field depending on action selected.
 
-example:
+```Example UI test sheet name : "t-test1"```.
 
 | Step | Action | Target | Input | Overrides |
 | --- | ----- | -------- | --- | ----- |
