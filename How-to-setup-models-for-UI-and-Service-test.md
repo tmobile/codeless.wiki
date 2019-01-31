@@ -22,6 +22,12 @@ slack:
 button:
     by: "id"
     locator: "searchbutton"
+register:
+    by: "linktext"
+    locator: "registerButton"
+createAccount:
+    by: "partiallinktext"
+    locator: "create"
 ```
 
 > save your model files as yaml in models folder of skeleton project with above format.
