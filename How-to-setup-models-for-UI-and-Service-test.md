@@ -25,4 +25,4 @@ button:
 ```
 
 > save your model files as yaml in models folder of skeleton project with above format.
-> refer to the element you want to interact with in your test case steps Target column.
+> refer to the element you want to interact within your test case steps, in the Target column. For example, when attempting to refer to the browse element defined above, and assuming this file had the directory of example/examplepage.yml inside the models folder, the Target column in the test sheet would contain: example.examplepage.browse 
