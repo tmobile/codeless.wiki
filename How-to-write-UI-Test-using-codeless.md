@@ -2,10 +2,10 @@
  - Setup a root folder named suites in codeless_skeleton which contains all the .xlsx test suite files (API, UI or a hybrid), including new ones you would write yourself.
  - Create a new .xlsx file in codeless skeleton   
 ```ExampleFileName: "demo_ui.xlsx"```. <br/>
-```ExampleTestSuiteFilePath: project_directory/example_usage/suites/demo_ui.xlsx```. 
+```ExampleTestSuiteFilePath: project_directory/codeless_skeleton/suites/demo_ui.xlsx```. 
 
 ### 1.1 Setting up UI config sheet
- - Create a config sheet in the .xlsx file that was created in the step 1 and sheet name must start with  **"c-"** . <br/>```Example UI config sheet name : "c-demo"```.
+ - Create a config sheet in the .xlsx file that was created in the step 1. Config sheets **MUST** use the preface **"c-"** . <br/>```Example UI config sheet name : "c-demo"```.
 
 | key |	value |	comments |
 | --- | ----- | -------- |
@@ -23,4 +23,32 @@
 | webdriver.hub | remote webdriver url | Ex: Sauce url to run it on Sauce labs |
 
 ### 1.2 Writing a sample UI TestCase:
- - Create a new sheet in the same suite file that was created in step 1
+ - Create a new sheet in the same suite file that was created in step 1. TestCase sheets **MUST** use the preface **"t-"**
+<br/>```Example UI TestCase sheet name : "t-test1"```.
+ - Test suites **must** have at least one TestCase sheet, but can have as many as needed.
+
+This sheet defines five common column that is used by the framework to load it appropriately. 
+
+* Step column
+  * Required. 
+  * Short description of the test step. Can be any text value.
+* Action column
+  * Required.
+  * Codeless Framework keyword. 
+  * Defines action the Codeless Framework will take for this test case step.
+* Target column
+  * Required for click, sendKeys and serviceCall actions.
+* Input column
+  * Required for config, navigate, sendKeys and serviceCall actions.
+  * Variable text field depending on action selected.
+* Override column
+  * Optional in most cases. Required in some cases with API service calls. (serviceCall action).
+  * Variable text field depending on action selected.
+
+### Commenting out test steps: 
+Users can skip test steps if the step name is prefixed with '#' symbol.
+example:
+```
+#step_name
+```
+In this sheet, the user can start writing out the test steps desired for this test case, using the Framework Suite Keywords. An example of this can be seen in the sampletest.xlsx, already included in the **example_usage/suites** directory.
