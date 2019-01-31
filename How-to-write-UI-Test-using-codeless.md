@@ -48,6 +48,13 @@ An example of a TestCase sheet can be found in the **example_usage/suites** dire
   * Optional in most cases. Required in some cases with API service calls. (serviceCall action).
   * Variable text field depending on action selected.
 
+example:
+
+| Step | Action | Target | Input | Overrides |
+| --- | ----- | -------- | --- | ----- |
+| config setup | config |  |  |  |
+| Navigate to UI page | goto |  | https://google.com |  |
+| close browser | close |  |  |  |
 ### Commenting out test steps: 
 Users can skip test steps if the step name is prefixed with '#' symbol.
 example:
