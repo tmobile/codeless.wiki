@@ -37,7 +37,7 @@ An example of a TestCase sheet can be found in the **example_usage/suites** dire
   * Short description of the test step. Can be any text value.
 * Action column
   * Required.
-  * Codeless Framework keyword. 
+  * Codeless [Framework keyword](https://github.com/tmobile/codeless/wiki/Framework-Suite-Keywords). 
   * Defines action the Codeless Framework will take for this test case step.
 * Target column
   * Required for click, sendKeys and serviceCall actions.
