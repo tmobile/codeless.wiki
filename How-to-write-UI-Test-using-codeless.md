@@ -1,6 +1,6 @@
 ## 1.Creating UI Test Suite
- - Setup a root folder named suites in codeless_skeleton which contains all the .xlsx test suite files (API, UI or a hybrid), including new ones you would write yourself.
- - Create a new .xlsx file in codeless skeleton   
+ - Setup a root folder named suites in example_usage which contains all the .xlsx test suite files (API, UI or a hybrid), including new ones you would write yourself.
+ - Create a new .xlsx file in example_usage   
 ```ExampleFileName: "demo_ui.xlsx"```. <br/>
 ```ExampleTestSuiteFilePath: project_directory/codeless_skeleton/suites/demo_ui.xlsx```. 
 
