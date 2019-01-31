@@ -23,11 +23,14 @@
 | webdriver.hub | remote webdriver url | Ex: Sauce url to run it on Sauce labs |
 
 ### 1.2 Writing a sample UI TestCase:
+ - In this sheet, the user can start writing out the test steps desired for this test case, using the Framework Suite Keywords.
  - Create a new sheet in the same suite file that was created in step 1. TestCase sheets **MUST** use the preface **"t-"**
 <br/>```Example UI TestCase sheet name : "t-test1"```.
  - Test suites **must** have at least one TestCase sheet, but can have as many as needed.
 
-This sheet defines five common column that is used by the framework to load it appropriately. 
+This sheet defines five common columns that are used by the framework to load it appropriately. 
+
+An example of a TestCase sheet can be found in the **example_usage/suites** directory.
 
 * Step column
   * Required. 
@@ -51,4 +54,4 @@ example:
 ```
 #step_name
 ```
-In this sheet, the user can start writing out the test steps desired for this test case, using the Framework Suite Keywords. An example of this can be seen in the sampletest.xlsx, already included in the **example_usage/suites** directory.
+
