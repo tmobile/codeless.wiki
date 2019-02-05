@@ -65,5 +65,5 @@ How to change library code and compile
 - Models
 - [Suites](https://github.com/tmobile/codeless/wiki/How-to-write-Test-Suites)
 - [UI Test Specifics](https://github.com/tmobile/codeless/wiki/How-to-write-UI-Test-using-codeless)
-- API Test Specifics
+- [API Test Specifics] (https://github.com/tmobile/codeless/wiki/Postman-Integration-and-Overrides)
 - Hybrid Test (passing variables between the two)
