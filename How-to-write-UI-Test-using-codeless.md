@@ -86,6 +86,6 @@ them.
 | Override | Description |
 | --- | --- |
 | assertNotNull::WebElement| Check if an element you have targeted exists or not |
-| assertEquals::WebDriver::getTitle::<expected> | This is comparing title of the navigated page equal to expected string value  |
-| assertEquals::WebElement::getText::<expected> | This assertion is similar to the 2nd one, the difference is on top we are geting title of the page from webDriver here we are getting text value of an element and comparing it with an expected string value |
+| assertEquals::WebDriver::getTitle::expected | This is comparing title of the navigated page equal to expected string value  |
+| assertEquals::WebElement::getText::expected | This assertion is similar to the 2nd one, the difference is on top we are geting title of the page from webDriver here we are getting text value of an element and comparing it with an expected string value |
 | assertEquals::WebElement::getTagName::input | This is an assertion used if you like to check whether an element is an input field by checking tag name of the element. you can check different types of tag names. |
