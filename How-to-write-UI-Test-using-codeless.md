@@ -54,6 +54,8 @@ An example of a TestCase sheet can be found in the **example_usage/suites** dire
 | --- | ----- | -------- | --- | ----- |
 | config setup | config |  |  |  |
 | Navigate to UI page | goto |  | https://google.com |  |
+| search for "T-Mobile" | sendkeys| {{searchElement}} | T-Mobile |  |
+| click search | click | {{searchBar}} |  |  |
 | close browser | close |  |  |  |
 ### Commenting out test steps: 
 Users can skip test steps if the step name is prefixed with '#' symbol.
@@ -61,4 +63,18 @@ example:
 ```
 #step_name
 ```
+
+### 1.3 Writing a sample UI Datasheet  
+ - In this sheet, the user can create variables with values that is used in the test sheet to overwrite variable such as the host or web element.
+
+Suite Keywords.
+ - Create a new sheet in the same suite file that was created in step 1. Datasheet **MUST** use the preface **"d-"**
+
+```Example UI Datasheet name : "d-datasheet"```.
+
+| Key | Value |
+| --- | --- |
+| searchElement | Google.googlepage.searchbar |
+| searchBar | Google.googlepage.searchbutton |
+| TMobile | https://www.t-mobile.com |
 
