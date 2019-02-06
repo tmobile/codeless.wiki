@@ -78,7 +78,7 @@ Suite Keywords.
 | searchBar | Google.googlepage.searchbutton |
 | TMobile | https://www.t-mobile.com |
 
-### 1.3 Writing a UI Assertions
+### 1.4 Writing a UI Assertions
   You can define assertions under override column of you test steps. Below shows assertion examples and description of
 them.
 #### Different kinds of assertion types
