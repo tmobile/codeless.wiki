@@ -78,3 +78,14 @@ Suite Keywords.
 | searchBar | Google.googlepage.searchbutton |
 | TMobile | https://www.t-mobile.com |
 
+### 1.3 Writing a UI Assertions
+  You can define assertions under override column of you test steps. Below shows assertion examples and description of
+them.
+#### Different kinds of assertion types
+
+| Override | Description |
+| --- | --- |
+| assertNotNull::WebElement| Check if an element you have targeted exists or not |
+| assertEquals::WebDriver::getTitle::<expected> | This is comparing title of the navigated page equal to expected string value  |
+| assertEquals::WebElement::getText::<expected> | This assertion is similar to the 2nd one, the difference is on top we are geting title of the page from webDriver here we are getting text value of an element and comparing it with an expected string value |
+| assertEquals::WebElement::getTagName::input | This is an assertion used if you like to check whether an element is an input field by checking tag name of the element. you can check different types of tag names. |
