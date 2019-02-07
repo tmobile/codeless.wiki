@@ -63,6 +63,13 @@ Application and service models are seamlessly combined with keyword driven test 
 ..regression.xlsx
 ..new-project.xlsx
 ```
+Execution outputs
+ - Extent Report: gives report for each test and test steps (request and response values of each service steps).
+
+ - Screen Shots: Codeless framework take screenshots if a test step failed and puts it to a folder <INSTALL_ROOT>/example_usage/lib/FailedTestsScreenshots
+
+ - Logs: For each test suite the framework generates debug log under <INSTALL_ROOT>/example_usage/logs/ folder which can be useful when triangulating issues.
+
 # Contribute
 How to change library code and compile
 
