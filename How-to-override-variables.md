@@ -16,8 +16,8 @@ By allowing overriding parameters we are able to create a more dynamic way to pr
 ##### t-test
 | Step | Action | Target | Input | Overrides |
 | ----- | ----- | ----- | ----- | ----- |
-| GET call from customer api | serviceCall | customer.api.v1.employee.{id} | GET | path::id::{{empId1}} |
-| GET call from customer api | serviceCall | customer.api.v1.employee.{id} | GET | path::id::{{empId2}} |
+| GET call from customer api | serviceCall | customer.api.v1.employee.{id} | GET | ```path::id::{{empId1}}``` |
+| GET call from customer api | serviceCall | customer.api.v1.employee.{id} | GET | ```path::id::{{empId2}}``` |
 ##### t-dataSheet
 | Key | Value |
 | ----- | ----- | 
@@ -31,8 +31,8 @@ By allowing overriding parameters we are able to create a more dynamic way to pr
 | Step | Action | Target | Input | Overrides |
 | ----- | ----- | ----- | ----- | ----- |
 | Override dynamically on sample api's host and endpoint  | serviceCall | sample.api.create | POST | endpoint::host::{{apiHost}}::path::{{apiPath}} |
-|  Override dynamically on sample api's host | serviceCall | sample.api.create | POST | endpoint::host::{{apiHost}} |
-|  Override dynamically on sample api's endpoint | serviceCall | sample.api.create | POST | endpoint::path::{{apiPath}} |
+|  Override dynamically on sample api's host | serviceCall | sample.api.create | POST | ```endpoint::host::{{apiHost}}``` |
+|  Override dynamically on sample api's endpoint | serviceCall | sample.api.create | POST | ```endpoint::path::{{apiPath}}``` |
 ##### t-dataSheet
 | Key | Value |
 | ----- | ----- | 
