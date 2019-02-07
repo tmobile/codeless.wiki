@@ -30,6 +30,66 @@ createAccount:
 ```
 > save your model files as yaml files in the models folder of skeleton project with above format.
 
+# Defining service test model
+This section shows examples of how to specify service calls. The service model must be named "swagger.yaml". This model files need to have a correct yaml structure as shown below.
+```Example yaml file : "examplepage.yaml"```
+```
+swagger: '2.0'
+info:
+  description: '"Fake Online REST API for Testing and Prototyping"'
+  version: 1.0.0
+  title: JSON Placeholder REST API
+  contact:
+    name: Test
+    url: 'https://localhost/test'
+    email: test@test.com
+  license:
+    name: Apache License Version 2.0
+    url: 'https://www.apache.org/licenses/LICENSE-2.0"'
+host: 'http://dummy.restapiexample.com'
+paths:
+  /api/v1/employee/{id}:
+    get:
+      tags:
+        - albums-resource
+      summary: getAlbums
+      operationId: getAlbumsUsingGET
+      produces:
+        - '*/*'
+      responses:
+        '200':
+          description: OK
+          schema:
+            type: integer
+            format: int64
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+  /api/v1/create:
+    post:
+      tags:
+        - albums-resource
+      summary: getAlbums
+      operationId: getAlbumsUsingGET
+      produces:
+        - '*/*'
+      responses:
+        '200':
+          description: OK
+          schema:
+            type: integer
+            format: int64
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden
+        '404':
+          description: Not Found
+```
+
 
 # Using the UI test model
 In the example above, if there is a web element on a page with: **id = searchbutton**, you can declare that element as a button, by specifying that the locator is of type id. The example above also demonstrates other ways of declaring web elements, such as by name, xpath, etc... 
