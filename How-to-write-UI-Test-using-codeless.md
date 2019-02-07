@@ -65,7 +65,7 @@ example:
 ```
 
 ### 1.3 Writing a sample UI Datasheet  
- - In this sheet, the user can create variables with values that is used in the test sheet to overwrite variable such as the host or web element.
+ - In this sheet, the user can create keys with values that is used in the test sheet to overwrite variables such as the host or web element.
 
 Suite Keywords.
  - Create a new sheet in the same suite file that was created in step 1. Datasheet **MUST** use the preface **"d-"**
