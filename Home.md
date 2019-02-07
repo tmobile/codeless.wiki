@@ -42,7 +42,12 @@ Application and service models are seamlessly combined with keyword driven test 
 /bin
 ..run.bat
 ..run.sh
+
+/lib
 ..codeless_test.jar
+..ExtentReport.html
+..FailedTestsScreenshots
+../web_drivers
 
 /models
 ../customer-service
