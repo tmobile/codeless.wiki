@@ -34,7 +34,8 @@ Application and service models are seamlessly combined with keyword driven test 
 
 > Example usage project can be viewed here (link)
 
-- bin directory contains the framework jar and shell script executors
+- bin directory contains the shell script executors
+- lib directory contains the framework jar, the webdrivers folder, the failedTestsScreenshots folder, and the report that is generated after the jar is executed via the script
 - models directory contains multiple folders for defining service and ui application models
 - suites directory contains the excel workbooks defining test suites
 
