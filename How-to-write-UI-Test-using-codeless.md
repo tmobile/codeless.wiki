@@ -9,7 +9,6 @@
 
 | key |	value |	comments |
 | --- | ----- | -------- |
-| tep.files.enabled | TRUE | Pushes test generated files, such as screenshots, to the TEP reporting API so that they will be displayed in ETR reports. |
 | platform-type | chrome | Web driver platform type. Valid values are chrome, firefox, ie or emulator. Please note that ie is ONLY a valid option if running from a Windows OS. |
 | webdriver.runlocal | TRUE | Runs the webdriver on the local machine if TRUE, if FALSE runs on the remotw webdriver.|
 | webdriver.path.chrome | web_drivers/windows/chromedriver.exe | Path to the chrome webdriver to use for this machine. Installed under codeless skeleton <INSTALL_DIR>/lib/webdrivers/<OS>/ by default. For Windows: lib/web_drivers/windows/chromedriver.exe For Mac: lib/web_drivers/mac/chromedriver.exe |
