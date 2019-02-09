@@ -44,3 +44,6 @@ An example of a TestCase sheet can be found in the **example_usage/suites** dire
 
 | Step | Action | Target | Input | Overrides |
 | --- | ----- | -------- | --- | ----- |
+| config setup | config |  |  |
+| POST call to customer api | serviceCall | customer.api.v1.create | POST | body::string::{"name":"etp","salary":"123456789","age":"100"} |
+| GET call from customer api | serviceCall | customer.api.v1.employee.{id} | GET | ```path::id::123``` |
