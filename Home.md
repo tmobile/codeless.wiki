@@ -75,7 +75,5 @@ How to change library code and compile
 # Sub pages
 - [Variable Definitions](https://github.com/tmobile/codeless/wiki/Dynamic-variable-declaration)
 - [Models](https://github.com/tmobile/codeless/wiki/How-to-setup-models-for-UI-and-Service-test)
-- [Suites](https://github.com/tmobile/codeless/wiki/How-to-write-Test-Suites)
 - [UI Test Specifics](https://github.com/tmobile/codeless/wiki/How-to-write-UI-Test-using-codeless)
 - [API Test Specifics](https://github.com/tmobile/codeless/wiki/Postman-Integration-and-Overrides)
-- Hybrid Test (passing variables between the two)
