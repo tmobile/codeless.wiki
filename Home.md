@@ -15,7 +15,6 @@ Application and service models are seamlessly combined with keyword driven test 
 - Model-based Testing
 - Keyword Driven Test Steps
 - Hybrid Test Cases invoking APIs and web based UIs
-- Parallel Test Execution
 - Dynamic Test Data injection with Runtime Overrides
 - Selenium Grid support for remote UI test execution
 
