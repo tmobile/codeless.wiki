@@ -14,7 +14,7 @@
 | webdriver.tunnelIdentifier |  |  |
 
 
-### 1.2 Writing a sample Service Test TestCase:
+### 1.2 Writing a sample REST Service Test TestCase:
  - In this sheet, the user can start writing out the test steps desired for this test case, using the Framework Suite Keywords.
  - Create a new sheet in the same suite file that was created in step 1. TestCase sheets **MUST** use the preface **"t-"**
 <br/>```Example UI TestCase sheet name : "t-test1"```.
@@ -40,10 +40,31 @@ An example of a TestCase sheet can be found in the **example_usage/suites** dire
   * Optional in most cases. Required in some cases with API service calls. (serviceCall action).
   * Variable text field depending on action selected.
 
-```Example UI test sheet name : "t-test1"```.
+```Example Service test sheet name : "t-test1"```.
 
 | Step | Action | Target | Input | Overrides |
 | --- | ----- | -------- | --- | ----- |
 | config setup | config |  |  |
 | POST call to customer api | serviceCall | customer.api.v1.create | POST | body::string::{"name":"etp","salary":"123456789","age":"100"} |
 | GET call from customer api | serviceCall | customer.api.v1.employee.{id} | GET | ```path::id::123``` |
+
+### 1.3 Writing a sample SOAP Service Test TestCase:
+This section describes how you can write SOAP service tests in you codeless test sheet. 
+
+```Example UI test sheet name : "t-test1"```.
+
+| Step | Action | Target | Input | Overrides | Overrides |
+| --- | ----- | -------- | --- | ----- |
+| config setup | config |  |  |
+| Activate request | serviceCall | dsg.activateSubscriber.{{host1}} | POST | activateRequest | assert::XMLPATH::channelId::isEqualTo::METROv2 |
+
+Step and Action column value for SOAP test step has same definition as REST Service and UI test steps.
+
+* Target column
+    Target column has three dot(.) separated values. First part, "dsg" describes service folder under you model directory which has you wsdl file and request files. Then second part "activateSubscriber" defines SOAPAction value which should be save as .txt file. The third part "{{host1}}" describes host or endpoint for SOAP service call.
+    Requirement for this SOAP service call step is you have to save or define you wsdl file under your service folder which is "dsg" if we take above example. You also have to name the wsdl file as follow "wsdlFile.wsdl".
+    The last part of you Target column definition is "{{host1}}". As we state above this is an endpoint definition for SOAP Service call. The framework will try to fine value for host1 key in your dataSheet definations. you have to define a host1 key and endpoint value in you data sheet. Please don't use {{host}} as your endpoint. host is a default value used for any kind of service call.
+* Override column_1
+    This column is where you define request file used for your SOAP service step call. your request file should be saved under dsg folder as .txt file with your wsdl File. The First override column should have you request file and the second should define you assertions.
+* Overrides column_2
+    On second Override column for SOAP service call you need to define your assertions on service call response.
