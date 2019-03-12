@@ -48,7 +48,7 @@ An example of a TestCase sheet can be found in the **example_usage/suites** dire
 | POST call to customer api | serviceCall | customer.api.v1.create | POST | body::string::{"name":"etp","salary":"123456789","age":"100"} |
 | GET call from customer api | serviceCall | customer.api.v1.employee.{id} | GET | ```path::id::123``` |
 
-### 1.3 Writing a sample SOAP Service Test TestCase:
+### 1.3 Writing a sample SOAP Service testCase:
 This section describes how you can write SOAP service tests in you codeless test sheet. 
 
 ```Example UI test sheet name : "t-test1"```.
