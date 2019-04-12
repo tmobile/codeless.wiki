@@ -26,5 +26,6 @@
 | waitType::clickable | Overrides | waits until the webelement is clickable till the waitTime declared value if there is no waitTime declared it takes the  framework default value |
 | waitType::waitForPageLoad | Overrides | waits until the webpage is in ready state till the waitTime declared value if there is no waitTime declared it takes the framework default value |
 | waitType::browserSleep | Overrides | sleeps the browser till the waitTime declared value if there is no waitTime declared it takes the framework default value |
+| clickType::click | Overrides | Executes Selenium Default WebElement click() in the context of the currently selected frame or window default |
 | clickType::javascript | Overrides | Executes JavaScript in the context of the currently selected frame or window default |
 | clickType::scrollIntoView | Overrides | Scrolls into the view for that webelement on the webpage |
