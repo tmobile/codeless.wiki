@@ -33,6 +33,13 @@ For above ui step you are saying I want to use the JSONPATH id extracted from se
 #### Example Usage for exporting WebDriver or WebElement value from ui step and use it in another ui step or service step
  - In Overrides column you need to write as export::variablename::WebDriver/WebElement::corresponding methods
 | Driver or Element | Method |
+| ----------------- | ------ |
+| WebDriver | getTitle |
+| WebElement | getText |
+| WebElement | getTagName |
+| WebElement | getCssValue(String propertyName) |
+| WebElement | getAttribute(String name) |
+
 | Step| Action | Target| Input |overrides |
 | --------- | --------- | --------- | --------- | --------- |
 | uistepName | uiAction | foldername.yamlpagename.webelementname | | export::abc::WebDriver::getTitle |
