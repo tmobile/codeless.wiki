@@ -44,5 +44,9 @@ For above ui step you are saying I want to use the JSONPATH id extracted from se
 
 | Step| Action | Target| Input |overrides |
 | --------- | --------- | --------- | --------- | --------- |
-| uistepName | uiAction | foldername.yamlpagename.webelementname | | export::abc::WebDriver::getTitle |
+| uistepName | uiAction | | https://www.google.com | export::abc::WebDriver::getTitle |
+| uistepName | uiAction | foldername.yamlpagename.webelementname | {{abc}} | export::def::WebElement::getText |
+| serviceStepName | serviceAction | customer.api.v1.employee.{id} | GET | path::id::{{def}} |
+
+
 
