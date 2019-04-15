@@ -31,7 +31,7 @@ If you are not familiar on how to write service step, see How to write a Service
 For above ui step you are saying I want to use the JSONPATH id extracted from service step should be used as an Input and as an assertion expected value.
 
 #### Example Usage for exporting WebDriver or WebElement value from ui step and use it in another ui step or service step
- - In Overrides column you need to write as export::variablename::WebDriver/WebElement::corresponding methods.
+ - In Overrides column you need to write as `export::variablename::WebDriver/WebElement::corresponding methods`.
 
 | Driver or Element | Method |
 | ----------------- | ------ |
