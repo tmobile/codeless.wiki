@@ -29,3 +29,9 @@ If you are not familiar on how to write service step, see How to write a Service
 | uistepName | uiAction | foldername.yamlpagename.webelementname | {{keyname}} | assertEquals::WebDriver::getTitle::{{keyname}} |
 
 For above ui step you are saying I want to use the JSONPATH id extracted from service step should be used as an Input and as an assertion expected value.
+
+#### Example Usage for exporting WebDriver or WebElement from ui step and use it in another ui step or service step
+| Step| Action | Target| Input |overrides |
+| --------- | --------- | --------- | --------- | --------- |
+| uistepName | uiAction | foldername.yamlpagename.webelementname | | export::abc::WebDriver::getTitle |
+
