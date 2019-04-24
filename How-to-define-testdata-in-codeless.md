@@ -14,5 +14,5 @@
 ```Example File Name:  testdata.xlsx (any name)```.<br/>
 ```Example sheetnames in the testdata.xlsx file: Default sheetname should be datasheet and there is no specific name for other datasheets ```.
 
-### Defining a csv TestData File:
+### Defining a Csv TestData File:
 - Create a `.csv` file with the data as key value pairs in testdata folder. For csv files, sheet name will be same as file name and as you cannot create multiple sheets in the same csv file. You need to create a new csv file for environment specific data with the data as key value pairs.
