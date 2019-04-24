@@ -5,7 +5,8 @@
 ``` Example: testdata.filename = testdata.xlsx or testdata.csv```.
 - If your running a .csv file in your codeless.config.properties set testdata.filename = `testdata file name`.<br/>
 ``` Example: testdata.filename = testdata.xlsx or testdata.csv```
-- When you run your test it loads the the testdata file that you mentioned in your config sheet. If testdata file is excel file by default it loads the data from the sheet named datasheet. If testdata file is csv file it loads the data from that csv file and runs the test.
+- When you run your test it loads the the testdata file that you mentioned in your config sheet. If testdata file is excel file by default it loads the data from the sheet named datasheet. If testdata file is csv file it loads the data from that csv file and runs the test.<br/>
+` while reading the testdata the priority will be first it checks the system properties for that particular key. If it's null than it checks for environment property if it's null than it loads the corresponding value for that key from the testdata sheet `
 
 ### Defining a Excel TestData File:
 - Create a `.xlsx` file in testdata folder and default testdata sheetname should be `datasheet` and you can have N number of data sheets with customized sheetnames.
