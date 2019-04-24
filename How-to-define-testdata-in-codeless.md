@@ -1,6 +1,6 @@
 - First you need to create a folder named `testdata` in the root folder. All your test data files should be saved in that particular folder  <br/>
  ```example_usage/testdata```
-- Refer below how to create a .xlsx or .csv testdata files.
+- Refer below for how to create a .xlsx or .csv testdata files.
 - If your running a .xlsx file in your excel config sheet set testdata.filename = `testdata file name`.<br/>
 ``` Example: testdata.filename = testdata.xlsx or testdata.csv```.
 - If your running a .csv file in your codeless.config.properties set testdata.filename = `testdata file name`.<br/>
