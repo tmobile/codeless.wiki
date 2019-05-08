@@ -7,6 +7,7 @@ First, create an excel or csv test file and put that file under example_usage/co
 
 Second, go to your main test sheet that needs to refer above component you created under myComponent of components folder.
 Add a step that refers to your component as shown below:
+
 | Step | Action | Target | Input | Overrides |
 | --- | ----- | -------- | --- | ----- |
 | config setup | config |  |  |  |
