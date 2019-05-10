@@ -7,11 +7,11 @@ This page will give you the understanding and implementation of postman collecti
 * Go to `exmaple_usage/bin` in command prompt and execute as `run.bat <testsuitename.xlsx>`
 * Verify the logs and extended report for the test results.
 
-## From the sampletest.xlsx "t-omdb&imdb" tab, line 3 you will find the following:
+## From the sampletest.xlsx "t-omdb&imdb" tab, line 3 you will find the following (limited scope) columns:
 
 Step | Action | Target | Input | Overrides
 -----|--------|--------|-------|----------
-omdb call | serviceCall | sample.api.create | GET | endpoint::host::{{omdbhost}}::path::{{omdbpath}} (plus more columns)
+omdb call | serviceCall | sample.api.create | GET | endpoint::host::{{omdbhost}}::path::{{omdbpath}}
 
 >    Sample Test spreadsheet path: "example_usage/suites/testdata.xlsx"
 
