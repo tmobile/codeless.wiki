@@ -8,8 +8,9 @@ This page will give you the understanding and implementation of postman collecti
 * Verify the logs and extended report for the test results.
 
 ## From the sampletest.xlsx "t-omdb&imdb" tab, line 3 you will find the following:
->Step		Action		Target			Input	Overrides
->omdb call	serviceCall	sample.api.create	GET	endpoint::host::{{omdbhost}}::path::{{omdbpath}} (plus more columns)
+Step		Action		Target			Input	Overrides
+omdb call	serviceCall	sample.api.create	GET	endpoint::host::{{omdbhost}}::path::{{omdbpath}} (plus more columns)
+
 Sample Test spreadsheet path: "example_usage/suites/testdata.xlsx"
 
 This entry uses the Target value, find the "sample" postman collection, and reads the URL, looking for "api/create" as the intended URL target.  
