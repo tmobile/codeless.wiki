@@ -7,7 +7,7 @@ This page will give you the understanding and implementation of postman collecti
 * Go to `exmaple_usage/bin` in command prompt and execute as `run.bat <testsuitename.xlsx>`
 * Verify the logs and extended report for the test results.
 
-## From the sampletest.xlsx "t-omdb&imdb" tab, line 3 you will find the following (limited scope) columns:
+## From the sampletest.xlsx "t-omdb&imdb" tab, line 3 you will find the following columns (partial set):
 
 Step | Action | Target | Input | Overrides
 -----|--------|--------|-------|----------
