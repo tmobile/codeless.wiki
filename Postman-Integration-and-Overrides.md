@@ -13,14 +13,13 @@ Step | Action | Target | Input | Overrides
 -----|--------|--------|-------|----------
 omdb call | serviceCall | sample.api.create | GET | endpoint::host::{{omdbhost}}::path::{{omdbpath}} (plus more columns)
 
-Sample Test spreadsheet path: "example_usage/suites/testdata.xlsx"
+>    Sample Test spreadsheet path: "example_usage/suites/testdata.xlsx"
 
-This entry uses the Target value, find the "sample" postman collection, and reads the URL, looking for "api/create" as the intended URL target.  
-Postman collection path: "example_usage/models/sample/postman_collection.json"
+* This entry uses the Target value, find the "sample" postman collection, and reads the URL, looking for "api/create" as the intended URL target.  
+>    Postman collection path: "example_usage/models/sample/postman_collection.json"
 
-It then looks at the Overrides value, and replaces the values found in double brackets "{{value}}" with the corresponding value found in the testdata.xlsx spreadsheet.  
-Test data spreadsheet path: "example_usage/testdata/testdata.xlsx"
-
+* It then looks at the Overrides value, and replaces the values found in double brackets "{{valueToUse}}" with the corresponding value found in the testdata.xlsx spreadsheet.  
+>    Test data spreadsheet path: "example_usage/testdata/testdata.xlsx"
 
 ## Overriding or assigning values for variable in postman collection (set request body):
 This feature can be used to parse test data based on environment (Dev/Prod) without changing the postman collection.
