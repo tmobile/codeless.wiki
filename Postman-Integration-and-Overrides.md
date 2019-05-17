@@ -9,11 +9,11 @@ This page will give you the understanding and implementation of postman collecti
 
 ## From the sampletest.xlsx "t-omdb&imdb" tab, line 3 you will find the following columns (partial set):
 
-Step | Action | Target | Input | Overrides
------|--------|--------|-------|----------
-omdb call | serviceCall | omdb.Wall-E | GET | endpoint::host::{{omdbhost}}::path::{{omdbpath}}
-omdb call2 | serviceCall | omdb.othermovies.The Lion King | GET | endpoint::host::{{omdbhost}}::path::{{omdbpath}}
-omdb call3 | serviceCall | omdb.othermovies.scarymovies.Shaun of the Dead | GET | endpoint::host::{{omdbhost}}::path::{{omdbpath}}
+Step | Action | Target | Input 
+-----|--------|--------|-------
+omdb call | serviceCall | omdb.Wall-E | GET
+omdb call2 | serviceCall | omdb.othermovies.The Lion King | GET 
+omdb call3 | serviceCall | omdb.othermovies.scarymovies.Shaun of the Dead | GET 
 
 >    Sample Test spreadsheet path: "example_usage/suites/testdata.xlsx"
 
