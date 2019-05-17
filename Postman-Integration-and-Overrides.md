@@ -17,7 +17,9 @@ omdb call3 | serviceCall | omdb.othermovies.scarymovies.Shaun of the Dead | GET 
 
 >    Sample Test spreadsheet path: "example_usage/suites/testdata.xlsx"
 
-* This entry uses the Target value, find the "sample" postman collection, and reads the URL, looking for "api/create" as the intended URL target.  
+* This entry uses the Target value, find the "sample" postman collection, and reads the URL, looking for "Wall-E" as the intended request name.
+* If the desired request is in a collection folder, such as omdb.othermovies.The Lion King , will search for the folder "othermovies", then look for the request "The Lion King" in there.
+* Note that we support recursive folders. Example, the Shaun of the Dead entry.  
 >    Postman collection path: "example_usage/models/omdb/postman_collection.json"
 
 * It then looks at the Overrides value, and replaces the values found in double brackets "{{valueToUse}}" with the corresponding value found in the testdata.xlsx spreadsheet.  
