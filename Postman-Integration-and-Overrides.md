@@ -3,7 +3,7 @@ This page will give you the understanding and implementation of postman collecti
 * Create an API postman collection in standard format of postman (Of Postman v2.0.0 , and v2.1.0). Recommended is to export the API request format as collection from postman.
 * Create a folder with the service name with in the `models` folder and keep the collection inside of the service.
 * Create a test suite (.xlsx) with in the `suites` folder and update the test data `t-` tab with the test steps.
-* In test steps update the `Action` as `ServiceCall`, `Target` as `servicename.path` from `models`, `Input` as the API calling method `POST or GET or PUT or DELETE or any other`, rest of the fields can be more generic.
+* In test steps update the `Action` as `ServiceCall`, `Target` as `servicename.requestname` or `servicename.foldername.requestname` from `models` (Spaces are supported in folder names and request names), `Input` as the API calling method `POST or GET or PUT or DELETE or any other`, rest of the fields can be more generic.
 * Go to `exmaple_usage/bin` in command prompt and execute as `run.bat <testsuitename.xlsx>`
 * Verify the logs and extended report for the test results.
 
