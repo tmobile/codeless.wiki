@@ -24,6 +24,7 @@
 | endpoint | Overrides | keyword that let's you define host, path of a service call |
 | endpoint::host | Overrides | Defines host value of a service call endpoint |
 | protocol | Overrides | Defines protocol value of a service call endpoint |
+| NumFormat("format") | UI Assertion in Overrides | Allows to format a number to how the user sees fit. example: assertEquals::WebElement::getText::{{number}}::NumFormat(%,d). This will format the number with commas where applicable.
 | waitTime::value | Overrides | waits for that value of time |
 | waitType::visible | Overrides | waits until the webelement is visble till the waitTime declared value if there is no waitTime declared it takes the framework default value  |
 | waitType::clickable | Overrides | waits until the webelement is clickable till the waitTime declared value if there is no waitTime declared it takes the  framework default value |
