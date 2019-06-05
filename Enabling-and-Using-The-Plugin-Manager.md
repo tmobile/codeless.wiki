@@ -1,0 +1,1 @@
+This functionality was implemented to support test case reporting to a TCM such as Rally or qTest.
