@@ -80,4 +80,4 @@
         public Class getType() {
             return CodelessPluginManager.class;
         }
-}
+    }
