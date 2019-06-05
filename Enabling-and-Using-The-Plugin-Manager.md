@@ -1,7 +1,7 @@
 This functionality was implemented to support test case reporting to a TCM such as Rally or qTest.
 
 To enable support of plugins in the codeless framework, you first need a plugin jar (note if you create the plugin jar with dependencies, you can use that for test execution *and* plugins instead of having multiple jars) that contains a plugin manager class, such as the sample found here:
-https://github.com/tmobile/codeless/wiki/CodelessPluginManager-Class-Template
+https://github.com/tmobile/codeless/wiki/CodelessPluginManager-Class-Skeleton
 
 Each plugin handler will need to extend the TestReporter interface class found here:
 https://github.com/tmobile/codeless/wiki/Plugin-TestReporter-Interface-Class
