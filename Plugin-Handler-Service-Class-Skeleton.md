@@ -1,8 +1,7 @@
-    package com.tmobile.etp.codeless.plugin.reporting;
+    package com.tmobile.ct.codeless.plugin.reporting;
     
     //imports here
     import com.tmobile.ct.codeless.core.*;
-    import com.tmobile.etp.codeless.plugin.config.Config;
     
     public class ReportingPluginHandlerService extends TestReporter {
         // local class properties as needed
