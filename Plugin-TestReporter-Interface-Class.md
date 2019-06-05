@@ -1,13 +1,13 @@
-package com.tmobile.etp.codeless.plugin.reporting;
-
-import com.tmobile.ct.codeless.core.Execution;
-import com.tmobile.ct.codeless.core.Step;
-import com.tmobile.ct.codeless.core.Suite;
-import com.tmobile.ct.codeless.core.Test;
-
-public abstract class TestReporter {
-	// executions contain suites
-	public abstract void beforeExecution(Execution execution);
+    package com.tmobile.etp.codeless.plugin.reporting;
+    
+    import com.tmobile.ct.codeless.core.Execution;
+    import com.tmobile.ct.codeless.core.Step;
+    import com.tmobile.ct.codeless.core.Suite;
+    import com.tmobile.ct.codeless.core.Test;
+    
+    public abstract class TestReporter {
+    	// executions contain suites
+    	public abstract void beforeExecution(Execution execution);
 
 	public abstract void afterExecution(Execution execution);
 
@@ -24,4 +24,4 @@ public abstract class TestReporter {
 	public abstract void beforeStep(Step step);
 
 	public abstract void afterStep(Step step);
-}
+    }
