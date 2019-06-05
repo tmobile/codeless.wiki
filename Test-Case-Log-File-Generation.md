@@ -16,6 +16,10 @@ key|value
 ---|-----
 leave.test.log|true
 
+Note that leaving these values out defaults to false
+- No files will be written if "write.test.log" is not present.
+- Test case specific log files will be deleted if "leave.test.log" with a value of true is not present.
+
 This functionality was added to support uploading of unique test case logs to the test case manager of your choice using the plugins manager functionality (see https://github.com/tmobile/codeless/wiki/Enabling-and-Using-The-Plugin-Manager).
 
 
