@@ -16,6 +16,7 @@ If you are not familiar on how to write service step, see How to write a Service
 
 - In any service call step depends on where you want to use we need to write as shown below. So at run time it replaces it with dynamic value from the response body of the export service teststep
 
+- Other keywords besides JSONPATH that you can use are HEADER, HEADER_REQUEST,BODYSTRING,JSONPATH_REQUEST, and XMLPATH. The 2 keywords ending on "_REQUEST" exports variables that were used in the request, rather than the response.
 #### Example usage for PathParams override of a service step
 
 | Step| Action | Target| Input |overrides |
