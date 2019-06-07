@@ -19,7 +19,7 @@
 | body::string | Overrides | ... |
 | path | Overrides | Reference query path of a service call|
 | bodytemplate | Overrides | Defines request body key value pair for a service step |
-| bodyfield | Overrides | Defines a specific field in a request body to be overridden with a key value pair |
+| bodyfield | Overrides | Defines a specific field in a request body to be overridden with a key value pair. The key can be a full json path of the field that is being overridden. |
 | JSONPATH | Overrides | Reference JSONPATH of a service call response |
 | endpoint | Overrides | keyword that let's you define host, path of a service call |
 | endpoint::host | Overrides | Defines host value of a service call endpoint |
