@@ -12,8 +12,7 @@
 |  |  |  |
 | {{<key>}} | Target, Input, Overrides | A dynamic value declaration that refers data from test data source or fulfilled at run time |
 | :: | Overrides | Used for keywords separation |
-|(#randNum::numOfDigits) or (#randNum::lowBound::upperBound) | Input, Overrides, Testdata | Function to generate a random number based on number of digits passed or a lower and upper bound|
-|(#timeStamp::format) or (#timeStamp::format::interval) or (#timeStamp::format::startBound::endBound) | Input, Overrides, Testdata | Function to generate the current timestamp with given format, or a random timestamp with given format and an interval of "Y" or "M" , specifying current year or month, or a random timestamp with given format and between a startBound and endBound. For more examples of formats for timestamp, please check https://help.sumologic.com/03Send-Data/Sources/04Reference-Information-for-Sources/Timestamps%2C-Time-Zones%2C-Time-Ranges%2C-and-Date-Formats |
+|(#randNum\\|\\|numOfDigits) or (#randNum\\|\\|lowBound\\|\\|upperBound) | Input, Overrides, Testdata | Function to generate a random number based on number of digits passed or a lower and upper bound. For more functions that codeless provides, check out [Data Manipulation Functions](https://github.com/tmobile/codeless/wiki/Data-Manipulation-Functions) |
 | export::empId::JSONPATH::id | Overrides | Indicates variable reference between two different steps. The export keyword says I want to export a value of "id" object from step execution of this service call response JSONPATH and then assign it to a variable called "empId" |
 | body | Overrides | ... |
 | body::string | Overrides | ... |
