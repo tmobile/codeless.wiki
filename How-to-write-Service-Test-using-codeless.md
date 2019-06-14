@@ -39,6 +39,13 @@ An example of a TestCase sheet can be found in the **example_usage/suites** dire
 * Override column
   * Optional in most cases. Required in some cases with API service calls. (serviceCall action).
   * Variable text field depending on action selected.
+  * Assertions for service steps are made here. Example of assertions in overrides can be: assert::RESPONSECODE::isEqualTo::200. All keywords to assert are:
+     - RESPONSECODE
+     - RESPONSETIME
+     - BODYSTRING
+     - HEADER
+     - JSONPATH
+     - XMLPATH
 
 ```Example Service test sheet name : "t-test1"```.
 
