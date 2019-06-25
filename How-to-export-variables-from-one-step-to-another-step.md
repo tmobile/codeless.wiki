@@ -31,6 +31,14 @@ If you are not familiar on how to write service step, see How to write a Service
 
 For above ui step you are saying I want to use the JSONPATH id extracted from service step should be used as an Input and as an assertion expected value.
 
+If a step requires multiple overrides, you can either write the other overrides in multiple overrides column, or write each override per line in a multi-line cell. (In excel, hit alt+enter to make a new line). 
+Example of an multi line override would be:
+ `export::accessToken::JSONPATH::id_token (alt+enter) `
+
+ `endpoint::host::{{host-url}} `
+
+in one override cell
+
 #### Example Usage for exporting WebDriver or WebElement value from ui step and use it in another ui step or service step
  - In Overrides column you need to write as `export::variablename::WebDriver/WebElement::corresponding methods`.
 
