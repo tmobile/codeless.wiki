@@ -30,8 +30,8 @@ There are also various math and string functions available. These can be execute
 #### Below are all the functions for under 'String'
 | keyword | Parameters | Description |
 | ------- | ------ | --------- |
-| lowercase | (value) | This function returns the string in all lowercase letters.|
-| uppercase | (value) | This function returns the string in all uppercase letters.|
+| lowerCase | (value) | This function returns the string in all lowercase letters.|
+| upperCase | (value) | This function returns the string in all uppercase letters.|
 | charAt | (value, index) | This function returns the character of the string at the index specified.(index starts at 0) |
 | contain | (value1, value2) | This function returns 'true' or 'false' , depending if value 1 contains value 2.|
 | compare | (value1, value2) | This function returns 'Equal' or 'Not Equal', depending if the two strings are equal or not.|
